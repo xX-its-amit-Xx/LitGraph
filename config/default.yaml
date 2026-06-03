@@ -1,0 +1,63 @@
+# LitGraph default configuration.
+# Every backend defaults to "mock" so the whole pipeline runs offline,
+# deterministically, with no GPU or model downloads. Swap in real backends by
+# editing the values below (and installing the matching extras: see pyproject).
+# Load with: litgraph.config.load_config("config/default.yaml")
+
+seed: 42
+log_level: INFO
+output_dir: outputs
+data_dir: data
+
+ingest:
+  extract_images: true
+  min_image_area: 2500.0   # pt^2 — ignore tiny inline glyph images
+  render_dpi: 200
+
+ocr:
+  enabled: true
+  engine: pytesseract       # pytesseract | doctr
+  min_text_chars_for_skip: 40
+  language: eng
+
+figure_caption:
+  spatial_weight: 0.6
+  semantic_weight: 0.4
+  max_distance: 120.0       # max pt gap for a figure/caption candidate
+  prefer_below: true
+
+vlm:
+  backend: mock             # mock | qwen2-vl | hf
+  model_name: Qwen/Qwen2-VL-2B-Instruct
+  device: auto
+  max_new_tokens: 512
+  dtype: auto
+
+ner:
+  backend: mock             # mock | scispacy | spacy
+  spacy_model: en_core_sci_sm
+
+chem:
+  use_rdkit: true
+  use_chemdataextractor: true
+
+llm:
+  backend: mock             # mock | hf | openai
+  model_name: Qwen/Qwen2.5-1.5B-Instruct
+  temperature: 0.0
+  max_new_tokens: 512
+
+graph:
+  backend: networkx         # networkx | neo4j
+  fuzzy_threshold: 90       # rapidfuzz score (0-100) to merge synonyms
+  neo4j_uri: bolt://localhost:7687
+  neo4j_user: neo4j
+  neo4j_password: neo4j
+  neo4j_database: neo4j
+
+query:
+  max_results: 50
+
+eval:
+  run_ablation: true
+  fuzzy_match_threshold: 85

@@ -1,0 +1,71 @@
+{
+  "doc_id": "demo01",
+  "triples": [
+    {
+      "subject": "MAPbI3",
+      "subject_type": "Material",
+      "predicate": "has_property",
+      "object": "power conversion efficiency",
+      "object_type": "Property",
+      "value": 22.1,
+      "unit": "%",
+      "relation": "="
+    },
+    {
+      "subject": "MAPbI3",
+      "subject_type": "Material",
+      "predicate": "has_property",
+      "object": "band gap",
+      "object_type": "Property",
+      "value": 1.55,
+      "unit": "eV",
+      "relation": "="
+    },
+    {
+      "subject": "MAPbI3",
+      "subject_type": "Material",
+      "predicate": "has_property",
+      "object": "fill factor",
+      "object_type": "Property",
+      "value": 0.79,
+      "unit": null,
+      "relation": "="
+    },
+    {
+      "subject": "MAPbI3",
+      "subject_type": "Material",
+      "predicate": "has_property",
+      "object": "open-circuit voltage",
+      "object_type": "Property",
+      "value": 1.12,
+      "unit": "V",
+      "relation": "="
+    },
+    {
+      "subject": "3a",
+      "subject_type": "Compound",
+      "predicate": "has_property",
+      "object": "IC50",
+      "object_type": "Property",
+      "value": 45.0,
+      "unit": "nM",
+      "relation": "="
+    },
+    {
+      "subject": "3b",
+      "subject_type": "Compound",
+      "predicate": "has_property",
+      "object": "IC50",
+      "object_type": "Property",
+      "value": 120.0,
+      "unit": "nM",
+      "relation": "="
+    }
+  ],
+  "figure_caption_links": [
+    [
+      "demo01-p1-fig0",
+      "demo01-p1-cap0"
+    ]
+  ]
+}

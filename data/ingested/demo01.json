@@ -1,0 +1,145 @@
+{
+  "doc_id": "demo01",
+  "source_path": "data/pdfs/demo01.pdf",
+  "title": "Demo: efficient perovskite solar cells and EGFR inhibitors",
+  "doi": null,
+  "year": 2026,
+  "authors": [
+    "LitGraph Demo Authors"
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "text_blocks": [
+        {
+          "id": "demo01-p1-blk0",
+          "page": 1,
+          "bbox": {
+            "x0": 80.0,
+            "y0": 60.0,
+            "x1": 520.0,
+            "y1": 84.0,
+            "page": 1
+          },
+          "text": "The mixed-cation perovskite MAPbI3 exhibits a power conversion efficiency (PCE) of 22.1% under AM1.5G illumination.",
+          "kind": "paragraph",
+          "font_size": 10.0,
+          "order": 0
+        },
+        {
+          "id": "demo01-p1-blk1",
+          "page": 1,
+          "bbox": {
+            "x0": 80.0,
+            "y0": 88.0,
+            "x1": 520.0,
+            "y1": 112.0,
+            "page": 1
+          },
+          "text": "The optical band gap of MAPbI3 was estimated at 1.55 eV by UV-Vis.",
+          "kind": "paragraph",
+          "font_size": 10.0,
+          "order": 1
+        },
+        {
+          "id": "demo01-p1-blk2",
+          "page": 1,
+          "bbox": {
+            "x0": 80.0,
+            "y0": 116.0,
+            "x1": 520.0,
+            "y1": 118.0,
+            "page": 1
+          },
+          "text": "The crystal structure was confirmed by XRD and corroborated by DFT calculations of the electronic structure.",
+          "kind": "paragraph",
+          "font_size": 10.0,
+          "order": 2
+        }
+      ],
+      "tables": [
+        {
+          "id": "demo01-p1-tbl0",
+          "page": 1,
+          "bbox": {
+            "x0": 80.0,
+            "y0": 420.0,
+            "x1": 520.0,
+            "y1": 520.0,
+            "page": 1
+          },
+          "rows": [
+            [
+              "Compound",
+              "IC50 (nM)"
+            ],
+            [
+              "3a",
+              "45"
+            ],
+            [
+              "3b",
+              "120"
+            ]
+          ],
+          "caption_id": "demo01-p1-cap1",
+          "raw_text": "Compound\tIC50 (nM)\n3a\t45\n3b\t120"
+        }
+      ],
+      "figures": [
+        {
+          "id": "demo01-p1-fig0",
+          "page": 1,
+          "bbox": {
+            "x0": 80.0,
+            "y0": 120.0,
+            "x1": 520.0,
+            "y1": 300.0,
+            "page": 1
+          },
+          "image_path": null,
+          "caption_id": null
+        }
+      ],
+      "captions": [
+        {
+          "id": "demo01-p1-cap0",
+          "page": 1,
+          "bbox": {
+            "x0": 80.0,
+            "y0": 308.0,
+            "x1": 520.0,
+            "y1": 336.0,
+            "page": 1
+          },
+          "text": "Figure 1. Current-voltage characteristics of the MAPbI3 device, showing a fill factor of 0.79 and an open-circuit voltage (Voc) of 1.12 V.",
+          "label": "Figure 1",
+          "target_kind": "figure"
+        },
+        {
+          "id": "demo01-p1-cap1",
+          "page": 1,
+          "bbox": {
+            "x0": 80.0,
+            "y0": 400.0,
+            "x1": 520.0,
+            "y1": 416.0,
+            "page": 1
+          },
+          "text": "Table 1. IC50 values of compounds against EGFR.",
+          "label": "Table 1",
+          "target_kind": "table"
+        }
+      ],
+      "is_scanned": false,
+      "ocr_used": false
+    }
+  ],
+  "metadata": {
+    "synthetic": true,
+    "license": "CC-BY-4.0",
+    "note": "Hand-authored synthetic IngestedDocument for the LitGraph demo and the multimodal-vs-text-only ablation."
+  }
+}

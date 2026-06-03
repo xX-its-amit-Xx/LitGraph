@@ -1,0 +1,38 @@
+# Conda environment for LitGraph.
+#   conda env create -f environment.yml
+#   conda activate litgraph
+#   pip install -e ".[all,dev]"   # installs LitGraph + heavy extras
+#
+# RDKit is best installed from conda-forge (below); the remaining heavy deps
+# (torch, transformers, scispacy, ...) are pip-installed via the extras so you
+# only pull what you need. The pipeline runs end-to-end on the core deps alone
+# using the deterministic "mock" backends.
+name: litgraph
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - rdkit>=2023.9          # cheminformatics; conda-forge build is the reliable one
+  - pip:
+      - pydantic>=2.5
+      - typer>=0.12
+      - rich>=13.0
+      - networkx>=3.0
+      - pyyaml>=6.0
+      - rapidfuzz>=3.0
+      - numpy>=1.24
+      # --- optional heavy backends (uncomment what you need) ---
+      # - pymupdf>=1.24
+      # - pdfplumber>=0.11
+      # - pytesseract>=0.3.10
+      # - torch>=2.2
+      # - transformers>=4.45
+      # - accelerate>=0.30
+      # - chemdataextractor2>=2.1
+      # - spacy>=3.7
+      # - scispacy>=0.5.4
+      # - neo4j>=5.0
+      # - matplotlib>=3.7
+      - pytest>=8.0
